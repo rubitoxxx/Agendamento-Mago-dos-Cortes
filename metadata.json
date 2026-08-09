@@ -1,0 +1,8 @@
+{
+  "name": "Barbearia Mago dos Cortes",
+  "description": "Sistema de agendamento online para barbearia com painel administrativo e gerenciamento de horários",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
